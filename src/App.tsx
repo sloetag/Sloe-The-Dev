@@ -14,7 +14,6 @@ export default function App() {
   return (
     <main className="min-h-screen bg-[#050505] text-white selection:bg-white/20">
       <CustomCursor />
-      
       <AnimatePresence mode="wait">
         {isLoading && <Loader key="loader" onComplete={() => setIsLoading(false)} />}
       </AnimatePresence>
